@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mikael Ari Wibisono | Translator and English Educator</title>
+<meta name="description" content="Interactive CV of Mikael Ari Wibisono, English–Indonesian legal and academic translator and English language educator based in Yogyakarta.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f4f7;--card:#fff;--ink:#141a23;--mute:#586272;--line:#d9dee6;--acc:#1d4ed8;--accbg:#e6edfd;
+--serif:"Newsreader",Georgia,serif;--sans:"Public Sans",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0f141b;--card:#171e28;--ink:#e8ecf2;--mute:#9aa6b6;--line:#2a3441;--acc:#7da2ff;--accbg:#1b2a4d}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans)}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{display:grid;grid-template-columns:280px minmax(0,1fr);max-width:1120px;margin:0 auto}
+aside{position:sticky;top:0;height:100vh;padding:32px 28px;display:flex;flex-direction:column;gap:20px;border-right:1px solid var(--line)}
+aside img{width:100%;max-width:200px;aspect-ratio:2/3;object-fit:cover;border-radius:4px;display:block}
+aside .who{font:600 1.15rem/1.25 var(--serif)}
+aside .who small{display:block;font:400 .85rem/1.4 var(--sans);color:var(--mute);margin-top:4px}
+nav{display:flex;flex-direction:column;gap:2px}
+nav a{text-decoration:none;color:var(--mute);padding:6px 10px;border-left:3px solid transparent;font-weight:500}
+nav a:hover{color:var(--ink)}
+nav a.on{color:var(--acc);border-left-color:var(--acc);background:var(--accbg)}
+.side-foot{margin-top:auto;display:flex;flex-direction:column;gap:8px;font-size:.9rem}
+button{font:inherit;cursor:pointer}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 12px;border-radius:6px;text-align:left}
+.btn:hover{border-color:var(--acc)}
+main{padding:56px 48px 80px;max-width:820px}
+section{margin-bottom:64px}
+h1{font:600 clamp(2.4rem,6vw,3.8rem)/1.05 var(--serif);margin:0 0 24px;letter-spacing:-.01em}
+h2{font:600 1.7rem/1.2 var(--serif);margin:0 0 20px}
+h3{font:600 1.05rem/1.3 var(--sans);margin:0}
+.pair{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:baseline;margin-bottom:28px;padding:16px 0;border-block:1px solid var(--line)}
+.pair b{font:600 .8rem var(--sans);color:var(--acc);border:1px solid var(--acc);border-radius:3px;padding:0 6px}
+.pair span{font:italic 400 1.35rem/1.35 var(--serif)}
+.lead{font-size:1.05rem;max-width:68ch}
+.motto{color:var(--mute);font-family:var(--serif);font-style:italic;font-size:1.1rem;margin-top:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 14px;border-radius:999px;font-size:.9rem}
+.chip[aria-pressed=true],.tab[aria-selected=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+@media (prefers-color-scheme:dark){.chip[aria-pressed=true],.tab[aria-selected=true]{color:#0f141b}}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:10px}
+details[hidden]{display:none}
+summary{list-style:none;cursor:pointer;padding:14px 18px;display:grid;grid-template-columns:1fr auto;gap:2px 16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";grid-row:1/3;grid-column:2;font-size:1.4rem;color:var(--acc);align-self:center}
+details[open] summary::after{content:"\2212"}
+summary .org{color:var(--mute);font-size:.92rem}
+summary .yr{grid-column:1;font-size:.85rem;color:var(--acc);font-weight:600}
+details ul{margin:0;padding:0 18px 16px 38px}
+details li{margin-bottom:6px}
+.time{border-left:2px solid var(--line);padding-left:22px;margin-left:6px}
+.time div{position:relative;margin-bottom:22px}
+.time div::before{content:"";position:absolute;left:-29px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.time .yr{font-size:.85rem;color:var(--acc);font-weight:600}
+.time p{margin:2px 0;color:var(--mute)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tab{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 16px;border-radius:6px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 22px}
+.panel[hidden]{display:none}
+.panel ul{margin:0;padding-left:20px}
+.panel li{margin-bottom:6px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.skills div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.skills b{display:block;margin-bottom:2px}
+.skills span{color:var(--mute);font-size:.92rem}
+.contact a{font:600 1.3rem var(--serif)}
+@media (max-width:860px){
+.wrap{display:block}
+aside{position:sticky;top:0;z-index:5;height:auto;flex-direction:row;align-items:center;gap:12px;padding:10px 16px;background:var(--bg);border:0;border-bottom:1px solid var(--line)}
+aside img,.side-foot,aside .who small{display:none}
+aside .who{font-size:1rem;white-space:nowrap}
+nav{flex-direction:row;overflow-x:auto}
+nav a{white-space:nowrap;border-left:0;border-bottom:3px solid transparent}
+nav a.on{border-bottom-color:var(--acc)}
+main{padding:32px 18px 60px}}
+@media print{aside .side-foot,nav,.chips,.tabs{display:none}.wrap{display:block}aside{position:static;height:auto;border:0}
+details{break-inside:avoid}details>*{display:block}.panel[hidden],details[hidden]{display:block}body{background:#fff;color:#000}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<aside>
+  <img src="assets/foto.jpg" alt="Portrait of Mikael Ari Wibisono" width="200" height="300">
+  <div class="who">Mikael Ari Wibisono<small>Translator and English educator, Yogyakarta</small></div>
+  <nav aria-label="Sections">
+    <a href="#profile">Profile</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="side-foot">
+    <button class="btn" id="print" type="button">Save as PDF or print</button>
+    <a href="mailto:mikaelariw@gmail.com">mikaelariw@gmail.com</a>
+  </div>
+</aside>
+
+<main>
+<section id="profile">
+  <h1>Mikael Ari Wibisono</h1>
+  <div class="pair" aria-label="Tagline in Indonesian and English">
+    <b lang="id">ID</b><span lang="id">Menerjemahkan makna, bukan sekadar kata.</span>
+    <b>EN</b><span>Translating meaning, not just words.</span>
+  </div>
+  <p class="lead">I am a language professional with a background in English Literature, currently pursuing a Master's in English Language Education at Sanata Dharma University. I translate between English and Indonesian, mainly legal, academic, institutional and business documents, and I have taught English and worked as a reporter.</p>
+  <p class="lead">I care about semantic accuracy, consistent terminology, confidentiality and deadlines, and I like working with teams from different disciplines.</p>
+  <p class="motto">“My friends and family are my strength, and I strive to be theirs.”</p>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="chips" role="group" aria-label="Filter experience">
+    <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" type="button" data-f="translation" aria-pressed="false">Translation</button>
+    <button class="chip" type="button" data-f="teaching" aria-pressed="false">Teaching</button>
+    <button class="chip" type="button" data-f="journalism" aria-pressed="false">Journalism</button>
+  </div>
+
+  <details data-c="translation" open>
+    <summary><h3>Associate Translator</h3><span class="org">Makarim &amp; Taira | Counsellors at Law</span><span class="yr">2026 to present</span></summary>
+    <ul>
+      <li>Translate legal instruments, corporate documents and professional materials, English to Indonesian and Indonesian to English.</li>
+      <li>Research terminology and cross-reference legal provisions so that translations stay accurate and consistent.</li>
+      <li>Proofread and edit for grammar, readability and terminology, while handling confidential information with discretion.</li>
+    </ul>
+  </details>
+  <details data-c="translation">
+    <summary><h3>Freelance Translator</h3><span class="org">Credit Union Kalimantan</span><span class="yr">2018 to present</span></summary>
+    <ul>
+      <li>Translate institutional and organizational communication between English and Indonesian, keeping the original message and tone.</li>
+      <li>Review translated materials for clarity and consistency, and research suitable terminology.</li>
+    </ul>
+  </details>
+  <details data-c="teaching">
+    <summary><h3>English Language Teacher for Farming Communities</h3><span class="org">Gunung Kidul, Yogyakarta</span><span class="yr">2017 to 2026</span></summary>
+    <ul>
+      <li>Taught English to farming community members, adapting materials to their practical needs and backgrounds.</li>
+      <li>Designed learner-centered activities that build confidence and everyday communication.</li>
+    </ul>
+  </details>
+  <details data-c="teaching">
+    <summary><h3>Private English Tutor</h3><span class="org">Independent</span><span class="yr">2013 to present</span></summary>
+    <ul>
+      <li>Teach grammar, vocabulary, reading, writing and communication, tailored to each learner's level and goals.</li>
+      <li>Develop materials and assess progress so learners become more independent.</li>
+    </ul>
+  </details>
+  <details data-c="journalism">
+    <summary><h3>Reporter</h3><span class="org">Natas Media Group</span><span class="yr">2012 to 2014</span></summary>
+    <ul>
+      <li>Interviewed sources, researched and wrote reports for publication, applying editorial judgment to information from different sources.</li>
+    </ul>
+  </details>
+  <details data-c="journalism">
+    <summary><h3>Reporter</h3><span class="org">Majalah Pelita</span><span class="yr">2009 to 2011</span></summary>
+    <ul>
+      <li>Gathered information, conducted interviews and wrote reader-oriented reports, building a foundation in research and verification.</li>
+    </ul>
+  </details>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="time">
+    <div><span class="yr">2025 to present</span><h3>Master's in English Language Education</h3><p>Sanata Dharma University, Yogyakarta</p></div>
+    <div><span class="yr">2012 to 2016</span><h3>Bachelor's in English Literature</h3><p>Faculty of Letters, Sanata Dharma University, Yogyakarta. GPA 3.01</p></div>
+    <div><span class="yr">2009 to 2012</span><h3>Senior High School, Social Sciences</h3><p>Pangudi Luhur Senior High School, Yogyakarta</p></div>
+  </div>
+</section>
+
+<section id="expertise">
+  <h2>Expertise</h2>
+  <div class="tabs" role="tablist" aria-label="Areas of expertise">
+    <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="true" type="button">Translation</button>
+    <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" type="button">Quality and editing</button>
+    <button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false" type="button">Research and communication</button>
+    <button class="tab" role="tab" id="t4" aria-controls="p4" aria-selected="false" type="button">Teaching</button>
+  </div>
+  <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+    <ul>
+      <li>English–Indonesian and Indonesian–English translation of professional, institutional, academic and general documents.</li>
+      <li>Legal and corporate texts: legal terminology, statutory language, and preserving legal meaning.</li>
+      <li>Academic and scientific texts: research terminology, conceptual accuracy and scholarly register.</li>
+    </ul>
+  </div>
+  <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+    <ul>
+      <li>Bilingual proofreading and comparison of source and target texts.</li>
+      <li>Fixing grammatical, lexical, syntactic and semantic inconsistencies.</li>
+      <li>Terminology management and consistency checks across whole documents.</li>
+    </ul>
+  </div>
+  <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+    <ul>
+      <li>Collecting, evaluating and synthesizing information, including through interviews.</li>
+      <li>Terminology searches and contextual analysis to reduce ambiguity in translation.</li>
+      <li>Clear written and spoken communication with colleagues, clients, students and institutions.</li>
+    </ul>
+  </div>
+  <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+    <ul>
+      <li>Designing learning activities and adapting materials for different learners.</li>
+      <li>Learner-centered English instruction with a focus on practical communication.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><b>Microsoft Office</b><span>Word, Excel and PowerPoint for documents, data and presentations.</span></div>
+    <div><b>Language services</b><span>Translation both ways, proofreading, terminology research, linguistic editing.</span></div>
+    <div><b>Document processing</b><span>Preparing, formatting, editing and reviewing professional and academic documents.</span></div>
+    <div><b>Educational technology</b><span>Digital tools for teaching and learning English.</span></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Based in Yogyakarta, Indonesia. For translation work or collaboration, write to me at<br><a href="mailto:mikaelariw@gmail.com">mikaelariw@gmail.com</a></p>
+  <p style="color:var(--mute)">References available upon request.</p>
+</section>
+</main>
+</div>
+
+<script>
+// Experience filter
+const chips=document.querySelectorAll('.chip'),items=document.querySelectorAll('#experience details');
+chips.forEach(c=>c.addEventListener('click',()=>{
+  chips.forEach(x=>x.setAttribute('aria-pressed',x===c));
+  items.forEach(d=>d.hidden=c.dataset.f!=='all'&&d.dataset.c!==c.dataset.f);
+}));
+// Expertise tabs
+const tabs=[...document.querySelectorAll('.tab')];
+function pick(t){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;
+  document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>pick(t));
+  t.addEventListener('keydown',e=>{const n=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+    if(n){const x=tabs[(i+n+tabs.length)%tabs.length];x.focus();pick(x);}});});
+pick(tabs[0]);
+// Scroll spy
+const links=[...document.querySelectorAll('nav a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));
+}),{rootMargin:'-30% 0px -60% 0px'});
+document.querySelectorAll('main section').forEach(s=>io.observe(s));
+document.getElementById('print').addEventListener('click',()=>window.print());
+</script>
+</body>
+</html>
